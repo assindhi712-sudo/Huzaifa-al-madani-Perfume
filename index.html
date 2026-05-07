@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huzaifa (al madani) perfume</title>
+
+    <!-- Web App Metadata -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="apple-touch-icon" href="images/icon-192x192.png">
+
+    <!-- Stylesheets & Fonts -->
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="logo" data-aos="fade-down" data-aos-duration="1000">
+            <h1>Huzaifa <br><span>(al madani) perfume</span></h1>
+        </div>
+        <nav aria-label="Main navigation" class="nav-menu">
+            <ul class="nav-links">
+                <li data-aos="fade-down" data-aos-delay="100"><a href="#home">Home</a></li>
+                <li data-aos="fade-down" data-aos-delay="200"><a href="#shop">Shop</a></li>
+                <li data-aos="fade-down" data-aos-delay="300"><a href="#about">About Us</a></li>
+                <li data-aos="fade-down" data-aos-delay="400"><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions" data-aos="fade-down" data-aos-delay="500">
+            <a href="#cart" class="cart-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count">0</span>
+            </a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-image">
+                <div class="overlay"></div>
+                <img src="images/hero_banner.png" alt="Luxurious perfume background"
+                    onerror="this.src='https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=2000&auto=format&fit=crop'">
+            </div>
+            <div class="hero-content">
+                <h2 data-aos="fade-up" data-aos-duration="1200">Discover Your Signature Scent</h2>
+                <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200">Experience the luxury and elegance
+                    of Huzaifa (al madani) premium perfumes. Crafted with authenticity.</p>
+                <a href="#shop" class="cta-button" data-aos="zoom-in" data-aos-delay="600"
+                    data-aos-duration="1000">Explore Collection</a>
+            </div>
+            <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="1000"
+                data-aos-anchor-placement="top-bottom">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section id="shop" class="products-section">
+            <div class="section-title" data-aos="fade-up">
+                <h2>Our Best Sellers</h2>
+                <div class="divider"></div>
+                <p>Curated authentic fragrances for the modern soul</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-image">
+                        <img src="images/perfume_bottle_1.png" alt="Oud Al Lail Perfume Bottle"
+                            onerror="this.src='https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?q=80&w=600&auto=format&fit=crop'">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oud Al Lail</h3>
+                        <p class="product-description">A deep, luxurious scent with dark notes and gold accents.</p>
+                        <div class="price-action">
+                            <span class="product-price">Rs. 4,500</span>
+                            <button class="add-to-cart">Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-image">
+                        <img src="images/perfume_bottle_2.png" alt="Golden Musk Perfume Bottle"
+                            onerror="this.src='https://images.unsplash.com/photo-1594034873327-0b1a0e1c07bd?q=80&w=600&auto=format&fit=crop'">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Golden Musk</h3>
+                        <p class="product-description">An elegant crystal bottle featuring premium golden liquid.</p>
+                        <div class="price-action">
+                            <span class="product-price">Rs. 6,200</span>
+                            <button class="add-to-cart">Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="product-image">
+                        <img src="images/perfume_bottle_3.png" alt="Midnight Aqua Perfume Bottle"
+                            onerror="this.src='https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=600&auto=format&fit=crop'">
+                        <div class="product-overlay">
+                            <button class="quick-view">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Midnight Aqua</h3>
+                        <p class="product-description">A modern sleek bottle with refreshing aquatic vibes.</p>
+                        <div class="price-action">
+                            <span class="product-price">Rs. 3,800</span>
+                            <button class="add-to-cart">Add</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Features/Authenticity Section -->
+        <section class="features-section">
+            <div class="features-grid">
+                <div class="feature-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-icon">✨</div>
+                    <h3>100% Authentic</h3>
+                    <p>Genuine attars and perfumes sourced directly.</p>
+                </div>
+                <div class="feature-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Pure Ingredients</h3>
+                    <p>Natural extracts without harmful chemicals.</p>
+                </div>
+                <div class="feature-item" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="feature-icon">⏳</div>
+                    <h3>Long Lasting</h3>
+                    <p>Scents that stay with you all day long.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=800&auto=format&fit=crop"
+                        alt="About Huzaifa (al madani) Perfume">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h2>Our Heritage</h2>
+                    <div class="divider"></div>
+                    <p>Welcome to <strong>Huzaifa (al madani) perfume</strong>. We craft the finest fragrances using
+                        premium ingredients to leave a lasting impression. Our journey started with a deep passion for
+                        authentic, luxurious scents that define personality.</p>
+                    <p>Every bottle is a testament to our dedication to quality, blending traditional Middle Eastern
+                        notes with modern elegance.</p>
+                    <a href="#contact" class="outline-button">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-info" data-aos="fade-up" data-aos-delay="100">
+                <h3>Huzaifa <br><span>(al madani) perfume</span></h3>
+                <p>Email: contact@huzaifalmadani.com</p>
+                <p>Phone: +92 300 1234567</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                </div>
+            </div>
+            <div class="footer-links" data-aos="fade-up" data-aos-delay="300">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="500">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get special offers and updates.</p>
+                <form action="#" method="POST" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Huzaifa (al madani) perfume. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
